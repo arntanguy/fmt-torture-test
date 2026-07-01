@@ -19,7 +19,7 @@ jobs:
         os: [ubuntu]
         extends: ["", "pkgs-fmt_8", "pkgs-fmt_9", "pkgs-fmt_10", "pkgs-fmt_11", "pkgs-fmt_12"]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/install-nix-action@v31
       - uses: cachix/cachix-action@v17
         with:
